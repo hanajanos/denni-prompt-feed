@@ -6,7 +6,7 @@
     <description>Co je nového v AI a co to znamená pro vaši práci? Kuba, přiznaný AI podcaster vydavatele kveri, vybírá podstatné novinky pro grafiky, designéry, programátory a lidi, kteří s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou humoru, obvykle za 5 až 9 minut (ve slabší den kratší díl). Žádné prázdné čtení titulků — souvislosti a praktické dopady na základě ověřených primárních zdrojů.</description>
     <language>cs</language>
     <lastBuildDate>Tue, 22 Dec 2026 21:01:04 +0000</lastBuildDate>
-    <managingEditor>hanakudrnacova@gmail.com (kveri)</managingEditor>
+    <managingEditor>frigussro@gmail.com (kveri)</managingEditor>
     <generator>DenniPrompt/1.0 (kveri)</generator>
     <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -22,7 +22,7 @@
     <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/cover.png"/>
     <itunes:owner>
       <itunes:name>kveri</itunes:name>
-      <itunes:email>hanakudrnacova@gmail.com</itunes:email>
+      <itunes:email>frigussro@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
