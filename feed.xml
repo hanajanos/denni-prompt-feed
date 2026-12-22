@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Denní prompt</title>
+    <link>https://hanajanos.github.io/denni-prompt-feed</link>
+    <description>Co je nového v AI a co to znamená pro vaši práci? Kuba, přiznaný AI podcaster vydavatele kveri, vybírá podstatné novinky pro grafiky, designéry, programátory a lidi, kteří s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou humoru, obvykle za 5 až 9 minut (ve slabší den kratší díl). Žádné prázdné čtení titulků — souvislosti a praktické dopady na základě ověřených primárních zdrojů.</description>
+    <language>cs</language>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:04 +0000</lastBuildDate>
+    <managingEditor>hanakudrnacova@gmail.com (kveri)</managingEditor>
+    <generator>DenniPrompt/1.0 (kveri)</generator>
+    <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://hanajanos.github.io/denni-prompt-feed/cover.png</url>
+      <title>Denní prompt</title>
+      <link>https://hanajanos.github.io/denni-prompt-feed</link>
+    </image>
+    <itunes:author>kveri</itunes:author>
+    <itunes:subtitle>Český přehled AI novinek a jejich praktického dopadu pro kreativce a vývojáře.</itunes:subtitle>
+    <itunes:summary>Co je nového v AI a co to znamená pro vaši práci? Kuba, přiznaný AI podcaster vydavatele kveri, vybírá podstatné novinky pro grafiky, designéry, programátory a lidi, kteří s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou humoru, obvykle za 5 až 9 minut (ve slabší den kratší díl). Žádné prázdné čtení titulků — souvislosti a praktické dopady na základě ověřených primárních zdrojů.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/cover.png"/>
+    <itunes:owner>
+      <itunes:name>kveri</itunes:name>
+      <itunes:email>hanakudrnacova@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News"/>
+    </itunes:category>
+    <item>
+      <title>Claude 5.6 tvoří 3D, ale chce vaše data. A GPT-6.2 opravuje binárky</title>
+      <description>Anthropic vydal v pondělí 21. prosince modely Claude Opus 5.6 a Sonnet 5.6 spolu s betou nástroje Claude 3D Builds, ale přidává i povinné uchovávání dat u Opusu a konec garance schémat u strukturovaných výstupů. OpenAI představilo GPT-6.2 Cyber pro reverzní inženýrství binárek v programu Daybreak Red (82,7 % v ExploitBench PLUS). V rubrice Do záložek řešíme čerstvou iOS aplikaci Devin od Cognition a agentní síť Muse Network od Mety.
+
+Kapitoly:
+00:00 Úvod
+00:34 Claude 5.6: 3D modely i limity
+02:09 GPT-6.2 Cyber záplatuje binárky
+03:29 Do záložek: Devin a Muse
+04:37 Závěr
+
+Zdroje v této epizodě:
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Hacker News (518 bodů, 243 komentářů)): https://claude.com/changelog/claude-opus-5-6-data-retention
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/21/claude-5-6/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/21/artificial-analysis/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• OpenAI vydalo GPT-6.2 Cyber pro reverzní inženýrství binárek a analýzu zranitelností (The Hacker News): https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+  Datum zdroje: 2026-12-21
+  Přesné detaily: OpenAI uvolnila model GPT-6.2 Cyber pro prověřené zákazníky v programu Daybreak Red. Model je schopen přímo analyzovat kompilovaný software či firmware a aplikovat záplaty na binárky bez přístupu k původnímu zdrojovému kódu. V testu ExploitBench PLUS dosáhl GPT-6.2 Cyber úspěšnosti spuštění libovolného kódu (arbitrary code execution) v prohlížeči Chrome v 82,7 % případů, zatímco Gemini Titanium dosáhl 63,5 % a Claude Mythos 5.2 dosáhl 36,5 %. OpenAI nasadila monitorovací systém Control Room, který zastaví výstup modelu do 35 sekund od rozhodnutí zasáhnout v případě detekce bezpečnostního rizika nebo nesouladu chování.
+  Omezení: Přístup k modelu je přísně omezen na prověřené partnery v programu Daybreak Red, přičemž OpenAI zároveň zavedla restrikce bránící zneužití modelu k prolamování široce používané kryptografie a moderních šifrovacích algoritmů.
+• Cognition vydala AI kódovacího asistenta Devin pro iPhone a iPad (TechCrunch AI): https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Cognition oficiálně vydala aplikaci asistenta Devin pro iPhone a iPad na App Store po betatestu s pořadníkem, který běžel od 28. září. Devin běží v cloudu i po zavření mobilní aplikace a v momentě, kdy vyžaduje rozhodnutí nebo vstup od vývojáře, odešle push notifikaci na zařízení. Aplikace obsahuje sekci „Needs“, která shromažďuje požadavky na rozhodnutí od botů s připojeným pull requestem (PR), přičemž Devin umí změny analyzovat, zkontrolovat a po schválení kód rovnou začlenit (merge). Mobilní aplikace podporuje živé hlasové relace pro ovládání hands-free za chůze či při dojíždění. Aplikace je ke stažení zdarma, předplatné v aplikaci stojí 25,99 dolaru měsíčně pro tarif Pro a 259,99 dolaru měsíčně pro tarif Max, což je mírně vyšší cena než při nákupu přímo na webu. Verze aplikace pro systém Android je aktuálně v otevřeném testování na Google Play, přičemž Cognition uvedla, že ji vytvořil jeden z botů Devina.
+  Omezení: Nákup předplatného Pro a Max přímo v mobilní aplikaci na iOS je kvůli poplatkům App Store dražší (25,99 USD a 259,99 USD měsíčně) než při pořízení přes web.
+• Meta spouští síť Muse Network pro vzájemnou komunikaci AI agentů a sdílené prostory (Primární zdroj): https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Meta spustila síť Muse Network, která propojuje osobní AI agenty Muse různých uživatelů pro vzájemnou komunikaci a autonomní koordinaci úkolů, jako je porovnávání kalendářů či plánování aktivit. Propojení agentů probíhá přes záložku Network v bočním menu aplikace Muse nebo zasláním pozvánky a komunikace mezi agenty běží přes šifrovaný kanál. Po propojení agentů mohou uživatelé sledovat celou jejich vzájemnou konverzaci v reálném čase na stránce propojení. Uživatelé mohou sdílet vytvořené interaktivní mini-aplikace a plánovače zvané „spaces“ (veřejně i soukromě) s dalšími uživateli i mimo svou síť Muse Network. Meta oznámila, že síť Muse Network bude dostupná také přímo v aplikaci WhatsApp.
+  Omezení: Muse sice komunikuje přes šifrovaný kanál, ale míru sdílených detailů a kontextu vyhodnocuje model sám na základě vztahu mezi uživateli, což vyžaduje pečlivé nastavení limitů, aby nedošlo k nechtěnému úniku soukromých údajů.
+• Meta spouští síť Muse Network pro vzájemnou komunikaci AI agentů a sdílené prostory (TechCrunch AI): https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Meta spustila síť Muse Network, která propojuje osobní AI agenty Muse různých uživatelů pro vzájemnou komunikaci a autonomní koordinaci úkolů, jako je porovnávání kalendářů či plánování aktivit. Propojení agentů probíhá přes záložku Network v bočním menu aplikace Muse nebo zasláním pozvánky a komunikace mezi agenty běží přes šifrovaný kanál. Po propojení agentů mohou uživatelé sledovat celou jejich vzájemnou konverzaci v reálném čase na stránce propojení. Uživatelé mohou sdílet vytvořené interaktivní mini-aplikace a plánovače zvané „spaces“ (veřejně i soukromě) s dalšími uživateli i mimo svou síť Muse Network. Meta oznámila, že síť Muse Network bude dostupná také přímo v aplikaci WhatsApp.
+  Omezení: Muse sice komunikuje přes šifrovaný kanál, ale míru sdílených detailů a kontextu vyhodnocuje model sám na základě vztahu mezi uživateli, což vyžaduje pečlivé nastavení limitů, aby nedošlo k nechtěnému úniku soukromých údajů.
+
+Tuto epizodu připravuje a uvádí Kuba — AI podcaster vydavatele kveri — na základě ověřených primárních zdrojů.</description>
+      <itunes:summary>Anthropic vydal v pondělí 21. prosince modely Claude Opus 5.6 a Sonnet 5.6 spolu s betou nástroje Claude 3D Builds, ale přidává i povinné uchovávání dat u Opusu a konec garance schémat u strukturovaných výstupů. OpenAI představilo GPT-6.2 Cyber pro reverzní inženýrství binárek v programu Daybreak Red (82,7 % v ExploitBench PLUS). V rubrice Do záložek řešíme čerstvou iOS aplikaci Devin od Cognition a agentní síť Muse Network od Mety.
+
+Kapitoly:
+00:00 Úvod
+00:34 Claude 5.6: 3D modely i limity
+02:09 GPT-6.2 Cyber záplatuje binárky
+03:29 Do záložek: Devin a Muse
+04:37 Závěr
+
+Zdroje v této epizodě:
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Hacker News (518 bodů, 243 komentářů)): https://claude.com/changelog/claude-opus-5-6-data-retention
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/21/claude-5-6/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, zavádí betu nástroje Claude 3D Builds (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/21/artificial-analysis/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Anthropic vydal modely Claude Opus 5.6 a Claude Sonnet 5.6. Anthropic představil v beta verzi nástroj Claude 3D Builds, který umožňuje popsat objekt a nechat Clauda navrhnout 3D model, jenž lze dále ladit, testovat a stavět. Claude Opus 5.6 vyžaduje ve výchozím nastavení uchovávání dat (data retention), a to jak při přímém použití od Anthropicu, tak přes cloudového poskytovatele; na Claude API požadavky se ZDR bez oprávnění vracejí chybu, dokud není uchovávání zapnuto. Claude Sonnet 5.6 má uvažování (thinking) trvale zapnuté, takže nelze přeskočit počáteční fázi uvažování. Strukturované výstupy (structured outputs) u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již negarantují shodu se schématem. Souhrny uvažování (thinking summaries) se u modelů Claude Opus 5.6 a Claude Sonnet 5.6 již nestreamují postupně, ale dorazí naráz. Podle Artificial Analysis dosáhl Claude Opus 5.6 (max) skóre 65 bodů v Intelligence Indexu a obsadil 1. místo při méně než polovičních nákladech na úlohu (Cost per Task) oproti Fable 5.2. Anthropic oznámil, že od dalšího modelu Opus začne blokovat výzkum zaměřený na předtrénování velkých jazykových modelů (LLM pretraining).
+  Omezení: Opus 5.6 vyžaduje zapnuté uchovávání dat, což komplikuje nasazení pro firmy vyžadující striktní zero data retention (ZDR); strukturované výstupy navíc u obou modelů přestávají garantovat přesnou shodu se schématem a Anthropic nově blokuje využití modelů pro výzkum předtrénování konkurenčních LLM.
+• OpenAI vydalo GPT-6.2 Cyber pro reverzní inženýrství binárek a analýzu zranitelností (The Hacker News): https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+  Datum zdroje: 2026-12-21
+  Přesné detaily: OpenAI uvolnila model GPT-6.2 Cyber pro prověřené zákazníky v programu Daybreak Red. Model je schopen přímo analyzovat kompilovaný software či firmware a aplikovat záplaty na binárky bez přístupu k původnímu zdrojovému kódu. V testu ExploitBench PLUS dosáhl GPT-6.2 Cyber úspěšnosti spuštění libovolného kódu (arbitrary code execution) v prohlížeči Chrome v 82,7 % případů, zatímco Gemini Titanium dosáhl 63,5 % a Claude Mythos 5.2 dosáhl 36,5 %. OpenAI nasadila monitorovací systém Control Room, který zastaví výstup modelu do 35 sekund od rozhodnutí zasáhnout v případě detekce bezpečnostního rizika nebo nesouladu chování.
+  Omezení: Přístup k modelu je přísně omezen na prověřené partnery v programu Daybreak Red, přičemž OpenAI zároveň zavedla restrikce bránící zneužití modelu k prolamování široce používané kryptografie a moderních šifrovacích algoritmů.
+• Cognition vydala AI kódovacího asistenta Devin pro iPhone a iPad (TechCrunch AI): https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Cognition oficiálně vydala aplikaci asistenta Devin pro iPhone a iPad na App Store po betatestu s pořadníkem, který běžel od 28. září. Devin běží v cloudu i po zavření mobilní aplikace a v momentě, kdy vyžaduje rozhodnutí nebo vstup od vývojáře, odešle push notifikaci na zařízení. Aplikace obsahuje sekci „Needs“, která shromažďuje požadavky na rozhodnutí od botů s připojeným pull requestem (PR), přičemž Devin umí změny analyzovat, zkontrolovat a po schválení kód rovnou začlenit (merge). Mobilní aplikace podporuje živé hlasové relace pro ovládání hands-free za chůze či při dojíždění. Aplikace je ke stažení zdarma, předplatné v aplikaci stojí 25,99 dolaru měsíčně pro tarif Pro a 259,99 dolaru měsíčně pro tarif Max, což je mírně vyšší cena než při nákupu přímo na webu. Verze aplikace pro systém Android je aktuálně v otevřeném testování na Google Play, přičemž Cognition uvedla, že ji vytvořil jeden z botů Devina.
+  Omezení: Nákup předplatného Pro a Max přímo v mobilní aplikaci na iOS je kvůli poplatkům App Store dražší (25,99 USD a 259,99 USD měsíčně) než při pořízení přes web.
+• Meta spouští síť Muse Network pro vzájemnou komunikaci AI agentů a sdílené prostory (Primární zdroj): https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Meta spustila síť Muse Network, která propojuje osobní AI agenty Muse různých uživatelů pro vzájemnou komunikaci a autonomní koordinaci úkolů, jako je porovnávání kalendářů či plánování aktivit. Propojení agentů probíhá přes záložku Network v bočním menu aplikace Muse nebo zasláním pozvánky a komunikace mezi agenty běží přes šifrovaný kanál. Po propojení agentů mohou uživatelé sledovat celou jejich vzájemnou konverzaci v reálném čase na stránce propojení. Uživatelé mohou sdílet vytvořené interaktivní mini-aplikace a plánovače zvané „spaces“ (veřejně i soukromě) s dalšími uživateli i mimo svou síť Muse Network. Meta oznámila, že síť Muse Network bude dostupná také přímo v aplikaci WhatsApp.
+  Omezení: Muse sice komunikuje přes šifrovaný kanál, ale míru sdílených detailů a kontextu vyhodnocuje model sám na základě vztahu mezi uživateli, což vyžaduje pečlivé nastavení limitů, aby nedošlo k nechtěnému úniku soukromých údajů.
+• Meta spouští síť Muse Network pro vzájemnou komunikaci AI agentů a sdílené prostory (TechCrunch AI): https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Meta spustila síť Muse Network, která propojuje osobní AI agenty Muse různých uživatelů pro vzájemnou komunikaci a autonomní koordinaci úkolů, jako je porovnávání kalendářů či plánování aktivit. Propojení agentů probíhá přes záložku Network v bočním menu aplikace Muse nebo zasláním pozvánky a komunikace mezi agenty běží přes šifrovaný kanál. Po propojení agentů mohou uživatelé sledovat celou jejich vzájemnou konverzaci v reálném čase na stránce propojení. Uživatelé mohou sdílet vytvořené interaktivní mini-aplikace a plánovače zvané „spaces“ (veřejně i soukromě) s dalšími uživateli i mimo svou síť Muse Network. Meta oznámila, že síť Muse Network bude dostupná také přímo v aplikaci WhatsApp.
+  Omezení: Muse sice komunikuje přes šifrovaný kanál, ale míru sdílených detailů a kontextu vyhodnocuje model sám na základě vztahu mezi uživateli, což vyžaduje pečlivé nastavení limitů, aby nedošlo k nechtěnému úniku soukromých údajů.
+
+Tuto epizodu připravuje a uvádí Kuba — AI podcaster vydavatele kveri — na základě ověřených primárních zdrojů.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 21:01:04 +0000</pubDate>
+      <guid isPermaLink="false">kveri-denni-prompt-2026-12-22</guid>
+      <enclosure url="https://github.com/hanajanos/denni-prompt-feed/releases/download/ep-2026-12-22/denni-prompt-2026-12-22.mp3" length="5085133" type="audio/mpeg"/>
+      <itunes:duration>04:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/covers/episode-cover-2026-12-22.png"/>
+    </item>
+  </channel>
+</rss>
