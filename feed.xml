@@ -3,9 +3,9 @@
   <channel>
     <title>Denní prompt</title>
     <link>https://hanajanos.github.io/denni-prompt-feed</link>
-    <description>Co je nového v AI a co to znamená pro vaši práci? Kuba, přiznaný AI podcaster vydavatele kveri, vybírá podstatné novinky pro grafiky, designéry, programátory a lidi, kteří s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou humoru, obvykle za 5 až 9 minut (ve slabší den kratší díl). Žádné prázdné čtení titulků — souvislosti a praktické dopady na základě ověřených primárních zdrojů.</description>
+    <description>Co je nového v AI a co to znamená pro vaši práci? Každý všední den vybírá Kuba, AI podcaster od kveri, podstatné novinky pro kreativce, vývojáře a všechny, kdo s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou laskavého humoru. Žádný zbytečný hype ani prázdné čtení titulků, jen jasný kontext, praktické dopady a odkazy na ověřené zdroje u každé epizody.</description>
     <language>cs</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:07:16 +0000</lastBuildDate>
     <managingEditor>frigussro@gmail.com (kveri)</managingEditor>
     <generator>DenniPrompt/1.0 (kveri)</generator>
     <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
@@ -16,7 +16,7 @@
     </image>
     <itunes:author>kveri</itunes:author>
     <itunes:subtitle>Český přehled AI novinek a jejich praktického dopadu pro kreativce a vývojáře.</itunes:subtitle>
-    <itunes:summary>Co je nového v AI a co to znamená pro vaši práci? Kuba, přiznaný AI podcaster vydavatele kveri, vybírá podstatné novinky pro grafiky, designéry, programátory a lidi, kteří s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou humoru, obvykle za 5 až 9 minut (ve slabší den kratší díl). Žádné prázdné čtení titulků — souvislosti a praktické dopady na základě ověřených primárních zdrojů.</itunes:summary>
+    <itunes:summary>Co je nového v AI a co to znamená pro vaši práci? Každý všední den vybírá Kuba, AI podcaster od kveri, podstatné novinky pro kreativce, vývojáře a všechny, kdo s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou laskavého humoru. Žádný zbytečný hype ani prázdné čtení titulků, jen jasný kontext, praktické dopady a odkazy na ověřené zdroje u každé epizody.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/cover.png"/>
@@ -27,6 +27,80 @@
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
     </itunes:category>
+    <item>
+      <title>Grammarly platí za zneužitá jména a DeepMind hlídá agenty</title>
+      <description>Mateřská firma Grammarly, společnost Superhuman, zaplatí 3 až 3,5 milionu dolarů za AI funkci Expert Review, která bez souhlasu používala jména novinářů a autorů (22. 12. 2026). Google DeepMind představil 21. 12. 2026 hybridního bezpečnostního dohledového agenta pro Google Antigravity a aplikaci Gemini. Mistral spustil vědecký tým Mistral Discovery (22. 12. 2026) a v rubrice Do záložek řešíme dávkové zpracování ve Vercel AI Gateway a opravu pluginu datasette-export-database 0.3a3 po nálezu modelu Claude Opus 5.6.
+
+Kapitoly:
+00:00 Úvod
+00:35 Milionová pokuta pro Grammarly
+02:12 DeepMind hlídá AI agenty
+03:57 Mistral míří do vědy
+05:26 Do záložek: Vercel a Claude
+06:19 Závěr
+
+Zdroje v této epizodě:
+• Mateřská společnost Grammarly zaplatí až 3,5 milionu dolarů za zneužití jmen autorů v AI (The Verge AI): https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Mateřská společnost Grammarly, firma Superhuman, přistoupila na vyrovnání ve výši 3 až 3,5 milionu dolarů v hromadné žalobě kvůli AI funkci „Expert Review“. Funkce Expert Review generovala AI doporučení a textové úpravy, které bez jejich souhlasu připisovala konkrétním žurnalistům, spisovatelům a expertům. Hromadnou žalobu podala novinářka Julia Angwin s odůvodněním, že Superhuman porušil práva na soukromí, publicitu a zákony na ochranu podoby a identity v New Yorku a Kalifornii. Podle právního zástupce žalobců Petera Romera-Friedmana přesahuje částka vyrovnání více než 4,5násobek tržeb, které Superhuman z funkce Expert Review na Grammarly utržil. Podmínky vyrovnání ukládají společnosti Superhuman na dobu nejméně tří let získat předem souhlas, dohodnout odměnu a vysvětlit použití jména při zavedení komerční AI funkce uvádějící konkrétní experty. V rámci vyrovnání musí Superhuman prověřit stížnosti na neoprávněné použití jména, podoby či hlasu na svých platformách do 45 dnů a zřídit poradní sbor expertů.
+  Omezení: Funkci Expert Review společnost Grammarly vypnula již v březnu po reportáži The Verge a generální ředitel Superhuman Shishir Mehrotra ji označil za „špatnou funkci“ s minimálním využitím, přesto firma čelí pokutě v mnohonásobku jejích celkových tržeb.
+• Google DeepMind zavádí hybridní bezpečnostní dohled pro autonomní agenty v reálném čase (Google DeepMind Blog): https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Google DeepMind představil vestavěného bezpečnostního dohledového agenta (security oversight agent), který monitoruje a řídí zamýšlené akce autonomních agentů před jejich vykonáním namísto pouhé kontroly promptů a výstupů. Systém využívá hybridní architekturu, kde většinu rozhodnutí vykonává deterministický kód a bezpečnostní pravidla a AI je vyvolávána pouze selektivně pro konkrétní cílené úlohy. Dohledový agent se integruje s nástrojem Open Source Insights pro blokování známého škodlivého kódu a sleduje původ souborů i dat v rámci relace k odhalení vícekrokových útoků. V testování proti externímu útočnému rámci vykázal systém čtyřikrát méně úspěšných útoků než čistě AI monitorovací model a v nezávislých testech Gray Swan AI na modelu Gemini 3.8 Flash snížil úspěšnost prompt injection téměř trojnásobně oproti stávajícím ochranám. V interních testech DeepMindu zaměřených na koordinované útoky skupiny AI agentů (indirect prompt injection) dohlížecí agent snížil úspěšnost útoků o polovinu, přičemž v živých interních workflow Googlu propouští téměř 99 % akcí bez přerušení. Technologie chrání desítky milionů interních vývojářských akcí v Googlu a začíná postupné nasazování pro uživatele v režimu Auto v Google Antigravity (pro spouštění příkazů a webové odkazy) a pro spouštění kódu v aplikaci Gemini.
+  Omezení: Google DeepMind otevřeně přiznává, že žádné jednotlivé bezpečnostní opatření nezastaví všechny útoky a systém nezaručuje stoprocentní odolnost vůči pokročilým prompt injection útokům.
+• Mistral zakládá výzkumný tým Mistral Discovery a zaměřuje otevřené modely na vědu a simulace (Hacker News (1364 bodů, 273 komentářů)): https://mistral.ai/news/mistral-discovery/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Mistral AI oznámil spuštění nového výzkumného týmu Mistral Discovery zaměřeného na vědecké objevy prostřednictvím otevřených modelů a nástrojů. Tým Mistral Discovery čítá zhruba tucet vědců, funguje již několik měsíců a spolupracuje s veřejnými i průmyslovými partnery jako CNRS, INRIA, CERN, ASML a Samsung. S organizací CERN podepsal Mistral záměr vytvořit specializovaný fyzikální model trénovaný na miliardách simulovaných srážek na urychlovači LHC pro částicovou fyziku a návrh nového detektoru. Ve spolupráci s École Polytechnique publikoval tým preprinty neuronových architektur (arXiv:2612.08449, arXiv:2612.15105) zaměřené na předpovídání dynamických vlastností materiálů a plynů pro kvantové simulátory. Pro průmyslové simulace vyvinul tým Applied Science transformátor pro předpovídání tlakových a rychlostních polí pro ASML (arXiv:2610.14687) a tým AI for Engineering představil základní model Crashtral pro předpovídání deformace aut při nárazu s milimetrovou přesností. Mistral tvrdí, že jeho modely Mistral 5 Flash a Mistral 5 Nano vedou mezi open-weight modely v benchmarcích CritPt, RiemannBench, BrokenArXiv a MathArena, přičemž jsou 7× menší než konkurenční otevřený model Kimi K3.1.
+  Omezení: Část vědeckých architektur a modelů (například Crashtral nebo model pro LHC) je zatím ve stádiu rozpracovaných záměrů či preprintů a tvrzení o vedení v benchmarcích CritPt či RiemannBench nad Claude Fable 5.1 pocházejí výhradně ze自vlastního měření Mistralu bez nezávislé auditace třetí stranou.
+• Vercel AI Gateway spouští betu dávkového zpracování požadavků s nulovou marží a přímým streamingem k poskytovatelům (Vercel Blog): https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Vercel spustil beta verzi dávkového zpracování (batch processing) na své AI Gateway pro asynchronní textové úlohy, jako jsou evaluace, klasifikace a hromadná extrakce. Dávky jsou zpracovávány za nativní zlevněné ceny jednotlivých poskytovatelů a Vercel k nim nepřidává žádnou marži. AI Gateway neukládá data požadavků ani odpovědí na straně Vercelu (Zero payload storage), ale streamuje úlohy přímo do nativních dávkových API poskytovatelů. Vývojáři mohou využít existující kód pro OpenAI Batch nebo Anthropic Message Batches pouhou změnou baseURL, nebo použít AI SDK pro více modelů s podporou webhooků. Každý požadavek v dávce musí používat stejný model a dávky jsou dokončeny do 24 hodin. Dávkové zpracování lze propojit s Vercel Workflows pro spouštění více-krokových pipeline bez nutnosti cyklického dotazování (polling loop).
+  Omezení: Vzhledem k tomu, že upstreamoví poskytovatelé ukládají vstupy a výstupy dávek až do jejich vyzvednutí nebo vypršení, dávkové zpracování nepodporuje režimy Zero Data Retention (ZDR) ani Audited ZDR a při jejich aktivaci požadavky okamžitě selžou.
+• Simon Willison vydal opravu datasette-export-database před RCE zranitelností odhalenou modelem Claude Opus 5.6 (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/22/datasette-export-database/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Simon Willison vydal verzi 0.3a3 pluginu datasette-export-database. Nová verze opravuje chybu (#8), při níž mohl export databáze se škodlivým názvem souboru vyvolat spuštění kódu (code execution). Chybu odhalil model Claude Opus 5.6 během integrace tohoto pluginu do jiného projektu.
+
+Tuto epizodu připravuje a uvádí Kuba — AI podcaster vydavatele kveri — na základě ověřených primárních zdrojů.</description>
+      <itunes:summary>Mateřská firma Grammarly, společnost Superhuman, zaplatí 3 až 3,5 milionu dolarů za AI funkci Expert Review, která bez souhlasu používala jména novinářů a autorů (22. 12. 2026). Google DeepMind představil 21. 12. 2026 hybridního bezpečnostního dohledového agenta pro Google Antigravity a aplikaci Gemini. Mistral spustil vědecký tým Mistral Discovery (22. 12. 2026) a v rubrice Do záložek řešíme dávkové zpracování ve Vercel AI Gateway a opravu pluginu datasette-export-database 0.3a3 po nálezu modelu Claude Opus 5.6.
+
+Kapitoly:
+00:00 Úvod
+00:35 Milionová pokuta pro Grammarly
+02:12 DeepMind hlídá AI agenty
+03:57 Mistral míří do vědy
+05:26 Do záložek: Vercel a Claude
+06:19 Závěr
+
+Zdroje v této epizodě:
+• Mateřská společnost Grammarly zaplatí až 3,5 milionu dolarů za zneužití jmen autorů v AI (The Verge AI): https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Mateřská společnost Grammarly, firma Superhuman, přistoupila na vyrovnání ve výši 3 až 3,5 milionu dolarů v hromadné žalobě kvůli AI funkci „Expert Review“. Funkce Expert Review generovala AI doporučení a textové úpravy, které bez jejich souhlasu připisovala konkrétním žurnalistům, spisovatelům a expertům. Hromadnou žalobu podala novinářka Julia Angwin s odůvodněním, že Superhuman porušil práva na soukromí, publicitu a zákony na ochranu podoby a identity v New Yorku a Kalifornii. Podle právního zástupce žalobců Petera Romera-Friedmana přesahuje částka vyrovnání více než 4,5násobek tržeb, které Superhuman z funkce Expert Review na Grammarly utržil. Podmínky vyrovnání ukládají společnosti Superhuman na dobu nejméně tří let získat předem souhlas, dohodnout odměnu a vysvětlit použití jména při zavedení komerční AI funkce uvádějící konkrétní experty. V rámci vyrovnání musí Superhuman prověřit stížnosti na neoprávněné použití jména, podoby či hlasu na svých platformách do 45 dnů a zřídit poradní sbor expertů.
+  Omezení: Funkci Expert Review společnost Grammarly vypnula již v březnu po reportáži The Verge a generální ředitel Superhuman Shishir Mehrotra ji označil za „špatnou funkci“ s minimálním využitím, přesto firma čelí pokutě v mnohonásobku jejích celkových tržeb.
+• Google DeepMind zavádí hybridní bezpečnostní dohled pro autonomní agenty v reálném čase (Google DeepMind Blog): https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+  Datum zdroje: 2026-12-21
+  Přesné detaily: Google DeepMind představil vestavěného bezpečnostního dohledového agenta (security oversight agent), který monitoruje a řídí zamýšlené akce autonomních agentů před jejich vykonáním namísto pouhé kontroly promptů a výstupů. Systém využívá hybridní architekturu, kde většinu rozhodnutí vykonává deterministický kód a bezpečnostní pravidla a AI je vyvolávána pouze selektivně pro konkrétní cílené úlohy. Dohledový agent se integruje s nástrojem Open Source Insights pro blokování známého škodlivého kódu a sleduje původ souborů i dat v rámci relace k odhalení vícekrokových útoků. V testování proti externímu útočnému rámci vykázal systém čtyřikrát méně úspěšných útoků než čistě AI monitorovací model a v nezávislých testech Gray Swan AI na modelu Gemini 3.8 Flash snížil úspěšnost prompt injection téměř trojnásobně oproti stávajícím ochranám. V interních testech DeepMindu zaměřených na koordinované útoky skupiny AI agentů (indirect prompt injection) dohlížecí agent snížil úspěšnost útoků o polovinu, přičemž v živých interních workflow Googlu propouští téměř 99 % akcí bez přerušení. Technologie chrání desítky milionů interních vývojářských akcí v Googlu a začíná postupné nasazování pro uživatele v režimu Auto v Google Antigravity (pro spouštění příkazů a webové odkazy) a pro spouštění kódu v aplikaci Gemini.
+  Omezení: Google DeepMind otevřeně přiznává, že žádné jednotlivé bezpečnostní opatření nezastaví všechny útoky a systém nezaručuje stoprocentní odolnost vůči pokročilým prompt injection útokům.
+• Mistral zakládá výzkumný tým Mistral Discovery a zaměřuje otevřené modely na vědu a simulace (Hacker News (1364 bodů, 273 komentářů)): https://mistral.ai/news/mistral-discovery/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Mistral AI oznámil spuštění nového výzkumného týmu Mistral Discovery zaměřeného na vědecké objevy prostřednictvím otevřených modelů a nástrojů. Tým Mistral Discovery čítá zhruba tucet vědců, funguje již několik měsíců a spolupracuje s veřejnými i průmyslovými partnery jako CNRS, INRIA, CERN, ASML a Samsung. S organizací CERN podepsal Mistral záměr vytvořit specializovaný fyzikální model trénovaný na miliardách simulovaných srážek na urychlovači LHC pro částicovou fyziku a návrh nového detektoru. Ve spolupráci s École Polytechnique publikoval tým preprinty neuronových architektur (arXiv:2612.08449, arXiv:2612.15105) zaměřené na předpovídání dynamických vlastností materiálů a plynů pro kvantové simulátory. Pro průmyslové simulace vyvinul tým Applied Science transformátor pro předpovídání tlakových a rychlostních polí pro ASML (arXiv:2610.14687) a tým AI for Engineering představil základní model Crashtral pro předpovídání deformace aut při nárazu s milimetrovou přesností. Mistral tvrdí, že jeho modely Mistral 5 Flash a Mistral 5 Nano vedou mezi open-weight modely v benchmarcích CritPt, RiemannBench, BrokenArXiv a MathArena, přičemž jsou 7× menší než konkurenční otevřený model Kimi K3.1.
+  Omezení: Část vědeckých architektur a modelů (například Crashtral nebo model pro LHC) je zatím ve stádiu rozpracovaných záměrů či preprintů a tvrzení o vedení v benchmarcích CritPt či RiemannBench nad Claude Fable 5.1 pocházejí výhradně ze自vlastního měření Mistralu bez nezávislé auditace třetí stranou.
+• Vercel AI Gateway spouští betu dávkového zpracování požadavků s nulovou marží a přímým streamingem k poskytovatelům (Vercel Blog): https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Vercel spustil beta verzi dávkového zpracování (batch processing) na své AI Gateway pro asynchronní textové úlohy, jako jsou evaluace, klasifikace a hromadná extrakce. Dávky jsou zpracovávány za nativní zlevněné ceny jednotlivých poskytovatelů a Vercel k nim nepřidává žádnou marži. AI Gateway neukládá data požadavků ani odpovědí na straně Vercelu (Zero payload storage), ale streamuje úlohy přímo do nativních dávkových API poskytovatelů. Vývojáři mohou využít existující kód pro OpenAI Batch nebo Anthropic Message Batches pouhou změnou baseURL, nebo použít AI SDK pro více modelů s podporou webhooků. Každý požadavek v dávce musí používat stejný model a dávky jsou dokončeny do 24 hodin. Dávkové zpracování lze propojit s Vercel Workflows pro spouštění více-krokových pipeline bez nutnosti cyklického dotazování (polling loop).
+  Omezení: Vzhledem k tomu, že upstreamoví poskytovatelé ukládají vstupy a výstupy dávek až do jejich vyzvednutí nebo vypršení, dávkové zpracování nepodporuje režimy Zero Data Retention (ZDR) ani Audited ZDR a při jejich aktivaci požadavky okamžitě selžou.
+• Simon Willison vydal opravu datasette-export-database před RCE zranitelností odhalenou modelem Claude Opus 5.6 (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/22/datasette-export-database/
+  Datum zdroje: 2026-12-22
+  Přesné detaily: Simon Willison vydal verzi 0.3a3 pluginu datasette-export-database. Nová verze opravuje chybu (#8), při níž mohl export databáze se škodlivým názvem souboru vyvolat spuštění kódu (code execution). Chybu odhalil model Claude Opus 5.6 během integrace tohoto pluginu do jiného projektu.
+
+Tuto epizodu připravuje a uvádí Kuba — AI podcaster vydavatele kveri — na základě ověřených primárních zdrojů.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 04:07:16 +0000</pubDate>
+      <guid isPermaLink="false">kveri-denni-prompt-2026-12-23</guid>
+      <enclosure url="https://github.com/hanajanos/denni-prompt-feed/releases/download/ep-2026-12-23/denni-prompt-2026-12-23.mp3" length="6673600" type="audio/mpeg"/>
+      <itunes:duration>06:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/covers/episode-cover-2026-12-23.png"/>
+    </item>
     <item>
       <title>Claude 5.6 tvoří 3D, ale chce vaše data. A GPT-6.2 opravuje binárky</title>
       <description>Anthropic vydal v pondělí 21. prosince modely Claude Opus 5.6 a Sonnet 5.6 spolu s betou nástroje Claude 3D Builds, ale přidává i povinné uchovávání dat u Opusu a konec garance schémat u strukturovaných výstupů. OpenAI představilo GPT-6.2 Cyber pro reverzní inženýrství binárek v programu Daybreak Red (82,7 % v ExploitBench PLUS). V rubrice Do záložek řešíme čerstvou iOS aplikaci Devin od Cognition a agentní síť Muse Network od Mety.
