@@ -5,7 +5,7 @@
     <link>https://hanajanos.github.io/denni-prompt-feed</link>
     <description>Co je nového v AI a co to znamená pro vaši práci? Každý všední den vybírá Kuba, AI podcaster od kveri, podstatné novinky pro kreativce, vývojáře a všechny, kdo s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou laskavého humoru. Žádný zbytečný hype ani prázdné čtení titulků, jen jasný kontext, praktické dopady a odkazy na ověřené zdroje u každé epizody.</description>
     <language>cs</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:12:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:05:25 +0000</lastBuildDate>
     <managingEditor>frigussro@gmail.com (kveri)</managingEditor>
     <generator>DenniPrompt/1.0 (kveri)</generator>
     <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
@@ -27,6 +27,62 @@
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
     </itunes:category>
+    <item>
+      <title>Hlasem rovnou na 3D tiskárnu, tichý AI dodatek Sony a rychlý Marlin-4B</title>
+      <description>Simon Willison 30. prosince 2026 vyzkoušel hlasové ovládání aplikace Bambu Studio na Macu přes nástroj OpenAI Skydive a poslal nadiktovaný 3D model rovnou do tiskárny. V rubrice Do záložek rozebíráme aktualizaci PlayStation Privacy Policy (Version 10 / 08.2026) bez přímého opt-outu z trénování AI i nový 2,6GB open-source model Marlin-4B od Simeron Technologies na základu Qwen3.5-4B (Apache-2.0) s rychlostí 114,9 tok/s na Apple M4 Max.
+
+Kapitoly:
+00:00 Úvod
+00:22 OpenAI Skydive a Bambu Studio
+01:56 Do záložek: Sony a Marlin 4B
+03:02 Prompt dne: zadání pro 3D model
+03:28 Závěr
+
+Prompt dne ke zkopírování — Prompt dne: zadání pro 3D model (kreativci):
+„Navrhni přesný konstrukční popis jednoduchého 3D objektu pro tisk na domácí 3D tiskárně. Objekt je: [doplň předmět a účel]. Uveď konkrétní vnější rozměry v milimetrech, tloušťku stěn, doporučenou orientaci na tiskové podložce bez zbytečných podpor a tři věci, které si musím před tiskem zkontrolovat.“
+Tip k použití: Použij předtím, než začneš jednoduchý funkční díl modelovat v CADu nebo ho diktovat AI asistentovi.
+
+Zdroje v této epizodě:
+• Simon Willison otestoval hlasové 3D modelování na Macu propojením OpenAI Skydive a Bambu Studio (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/30/jarvis/
+  Datum zdroje: 2026-12-30
+  Přesné detaily: Vývojář Simon Willison použil nástroj Skydive od OpenAI k hlasovému ovládání aplikace Bambu Studio na počítači Mac. Postup umožňuje nahlas popsat jednoduchý 3D objekt, který systém následně namodeluje a odešle přímo do 3D tiskárny.
+• Sony aktualizovala pravidla PlayStationu: osobní data může využít k trénování AI bez přímého opt-outu (Hacker News (701 bodů, 404 komentářů)): https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+  Datum zdroje: 2026-12-27
+  Přesné detaily: Sony Interactive Entertainment aktualizovala své zásady ochrany osobních údajů (PlayStation Privacy Policy, Version 10 / 08.2026) a nově výslovně uvádí možnost využít osobní informace k vývoji nových technologií, včetně vyvíjení a trénování modelů umělé inteligence a strojového učení. Nová globální pravidla vstoupila v platnost již 29. září 2026 a sjednocují předchozí regionální verze do jediného dokumentu, avšak Sony začala uživatele e-mailem s oznámením „Global Privacy Policy Update“ informovat až na konci prosince 2026, téměř tři měsíce po nabytí účinnosti. Sony v oznámení uvedla, že pro nabytí účinnosti těchto změn není ze strany uživatelů vyžadována žádná akce, přičemž pokračování v používání služeb PlayStation je považováno za vyjádření souhlasu s revidovanými podmínkami. V sekci nastavení soukromí a voleb uživatele (Your Choices and Rights) neexistuje žádný vyhrazený přepínač pro opt-out z trénování AI systémů; dostupné volby umožňují pouze omezit personalizované nákupní doporučení a reklamy, určitá systémová data zařízení nebo hlasová data pro přepis chatu.
+  Omezení: Sony v aktualizovaných podmínkách vůbec nespecifikuje, které konkrétní kategorie osobních údajů jsou pro trénování AI modelů určeny, nepotvrdila, zda trénování na datech již reálně probíhá, a uživatele o změnách platných od září informovala s téměř tříměsíčním zpožděním bez poskytnutí přímého nástroje pro odmítnutí.
+• Simeron Technologies vydala Marlin-4B: 2,6GB model s rekurentní KV pamětí dosahuje 115 tokenů/s (Hacker News (474 bodů, 123 komentářů)): https://github.com/simeronAI/marlin
+  Datum zdroje: 2026-12-29…</description>
+      <itunes:summary>Simon Willison 30. prosince 2026 vyzkoušel hlasové ovládání aplikace Bambu Studio na Macu přes nástroj OpenAI Skydive a poslal nadiktovaný 3D model rovnou do tiskárny. V rubrice Do záložek rozebíráme aktualizaci PlayStation Privacy Policy (Version 10 / 08.2026) bez přímého opt-outu z trénování AI i nový 2,6GB open-source model Marlin-4B od Simeron Technologies na základu Qwen3.5-4B (Apache-2.0) s rychlostí 114,9 tok/s na Apple M4 Max.
+
+Kapitoly:
+00:00 Úvod
+00:22 OpenAI Skydive a Bambu Studio
+01:56 Do záložek: Sony a Marlin 4B
+03:02 Prompt dne: zadání pro 3D model
+03:28 Závěr
+
+Prompt dne ke zkopírování — Prompt dne: zadání pro 3D model (kreativci):
+„Navrhni přesný konstrukční popis jednoduchého 3D objektu pro tisk na domácí 3D tiskárně. Objekt je: [doplň předmět a účel]. Uveď konkrétní vnější rozměry v milimetrech, tloušťku stěn, doporučenou orientaci na tiskové podložce bez zbytečných podpor a tři věci, které si musím před tiskem zkontrolovat.“
+Tip k použití: Použij předtím, než začneš jednoduchý funkční díl modelovat v CADu nebo ho diktovat AI asistentovi.
+
+Zdroje v této epizodě:
+• Simon Willison otestoval hlasové 3D modelování na Macu propojením OpenAI Skydive a Bambu Studio (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/30/jarvis/
+  Datum zdroje: 2026-12-30
+  Přesné detaily: Vývojář Simon Willison použil nástroj Skydive od OpenAI k hlasovému ovládání aplikace Bambu Studio na počítači Mac. Postup umožňuje nahlas popsat jednoduchý 3D objekt, který systém následně namodeluje a odešle přímo do 3D tiskárny.
+• Sony aktualizovala pravidla PlayStationu: osobní data může využít k trénování AI bez přímého opt-outu (Hacker News (701 bodů, 404 komentářů)): https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+  Datum zdroje: 2026-12-27
+  Přesné detaily: Sony Interactive Entertainment aktualizovala své zásady ochrany osobních údajů (PlayStation Privacy Policy, Version 10 / 08.2026) a nově výslovně uvádí možnost využít osobní informace k vývoji nových technologií, včetně vyvíjení a trénování modelů umělé inteligence a strojového učení. Nová globální pravidla vstoupila v platnost již 29. září 2026 a sjednocují předchozí regionální verze do jediného dokumentu, avšak Sony začala uživatele e-mailem s oznámením „Global Privacy Policy Update“ informovat až na konci prosince 2026, téměř tři měsíce po nabytí účinnosti. Sony v oznámení uvedla, že pro nabytí účinnosti těchto změn není ze strany uživatelů vyžadována žádná akce, přičemž pokračování v používání služeb PlayStation je považováno za vyjádření souhlasu s revidovanými podmínkami. V sekci nastavení soukromí a voleb uživatele (Your Choices and Rights) neexistuje žádný vyhrazený přepínač pro opt-out z trénování AI systémů; dostupné volby umožňují pouze omezit personalizované nákupní doporučení a reklamy, určitá systémová data zařízení nebo hlasová data pro přepis chatu.
+  Omezení: Sony v aktualizovaných podmínkách vůbec nespecifikuje, které konkrétní kategorie osobních údajů jsou pro trénování AI modelů určeny, nepotvrdila, zda trénování na datech již reálně probíhá, a uživatele o změnách platných od září informovala s téměř tříměsíčním zpožděním bez poskytnutí přímého nástroje pro odmítnutí.
+• Simeron Technologies vydala Marlin-4B: 2,6GB model s rekurentní KV pamětí dosahuje 115 tokenů/s (Hacker News (474 bodů, 123 komentářů)): https://github.com/simeronAI/marlin
+  Datum zdroje: 2026-12-29…</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 04:05:25 +0000</pubDate>
+      <guid isPermaLink="false">kveri-denni-prompt-2026-12-30</guid>
+      <enclosure url="https://github.com/hanajanos/denni-prompt-feed/releases/download/ep-2026-12-30/denni-prompt-2026-12-30.mp3" length="3934259" type="audio/mpeg"/>
+      <itunes:duration>03:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/covers/episode-cover-2026-12-30.png"/>
+    </item>
     <item>
       <title>Skrytý skener v Claude Desktop a průnik do sandboxů Mistralu</title>
       <description>Anthropic po kritice komunity odstranil z Claude Desktop (verze 20.3155.2 na kanálu stable, 20.9373.0 na latest a 19.39161.8 na staggered) skrytý modul pro kontrolu zařízení, který v prosinci běžel na části osobních účtů; vývojáři si mohou ověřit i lokální trasovací soubory umber-finch.json. V rubrice Do záložek řešíme potvrzený listopadový průnik do Vibe sandboxů od Mistral AI a nutnou rotaci API klíčů a GitHub tokenů. Navíc přidáváme úterní vývojářský prompt pro rychlý bezpečnostní audit AI nástrojů.
