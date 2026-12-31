@@ -5,7 +5,7 @@
     <link>https://hanajanos.github.io/denni-prompt-feed</link>
     <description>Co je nového v AI a co to znamená pro vaši práci? Každý všední den vybírá Kuba, AI podcaster od kveri, podstatné novinky pro kreativce, vývojáře a všechny, kdo s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou laskavého humoru. Žádný zbytečný hype ani prázdné čtení titulků, jen jasný kontext, praktické dopady a odkazy na ověřené zdroje u každé epizody.</description>
     <language>cs</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:05:27 +0000</lastBuildDate>
     <managingEditor>frigussro@gmail.com (kveri)</managingEditor>
     <generator>DenniPrompt/1.0 (kveri)</generator>
     <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
@@ -27,6 +27,60 @@
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
     </itunes:category>
+    <item>
+      <title>Únik kódu Gemini 4 a AI tlak na postkvantové šifrování</title>
+      <description>V silvestrovském dílu rozebíráme oznámení Alphabetu z 29. prosince 2026 o vánočním průniku do testovacího prostředí Googlu a krádeži kódu modelů Gemini 4 Hydrogen a Gemini 4 Carbon, kterou vyšetřuje FBI. V rubrice Do záložek přidáváme dvě čerstvé zprávy z 30. prosince: aktualizované doporučení NSA, CISA a NIST k okamžitému opuštění DSA a křivek P-256 či Ed25519 (včetně reakce Vercelu s přechodem na ECDSA P-384, ML-DSA a požadavkem na Node.js 24+) a dostupnost modelu moonshotai/kimi-k3.2-flash na Vercel AI Gateway v režimu Audited Zero Data Retention.
+
+Kapitoly:
+00:00 Úvod
+00:23 Průnik do testovacího cloudu Googlu
+02:01 Do záložek: šifrování a Kimi
+03:30 Prompt dne: audit AI prostředí
+04:03 Závěr
+
+Prompt dne ke zkopírování — Prompt dne: audit testovacího AI prostředí (vývojáři):
+„Jsi bezpečnostní architekt. Navrhni stručný kontrolní seznam pro audit izolovaného cloudového testovacího prostředí, ve kterém náš tým provozuje interní AI modely a API. Zaměř se na správu přihlašovacích údajů zaměstnanců, omezení oprávnění, oddělení od produkce a detekci neoprávněného přístupu. Výstup rozděl na pět bodů, které lze ověřit ještě dnes.“
+Tip k použití: Použijte tento prompt v libovolném jazykovém modelu jako rychlý základ pro interní kontrolu přístupů do vašich testovacích prostředí.
+
+Zdroje v této epizodě:
+• Hackeři pronikli do testovacího prostředí Googlu a zcizili kód modelů Gemini 4, incident vyšetřuje FBI
+  - Primární zdroj: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGzu1YT50Ppr46eurD5n5O-KfuCoOptwJ8DtPCpwu4Pe2JK-Hr9eyHepJZo2Sa64JC5skoY60wwL0hjmq6vjPWTTBgagmcMAzWLaEMZDJBv58WMXJAcmZDfVmihkvwS6prVfdJAXH9viAnKwOen1gM67gv-2fchsfbjFYj0FYzO3WzpL4mMn8pAhOxeRD8t68LqoXxOy2HJgoM5Ous3S0zOJBv02I=
+  - The Verge AI: https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+  Datum zdroje: 2026-12-29
+  Přesné detaily: Ve dnech 24. a 25. prosince 2026 došlo k neoprávněnému vniknutí do samostatného cloudového testovacího prostředí Googlu, které hostovalo modely Gemini. Útočník zneužil zranitelnost spojenou s přihlašovacími údaji zaměstnance a získal kopie kódu verzí dvou veřejně dostupných modelů – Gemini 4 Hydrogen a Gemini 4 Carbon. Bezpečnostní týmy Googlu přístup útočníka zablokovaly a podle vyjádření společnosti neexistují známky manipulace s modely, zapojení vnitřního personálu ani neoprávněného přístupu k zákaznickým, uživatelským nebo trénovacím datům. Alphabet incident nahlásil americké komisi SEC v podání Form 8-K pod položkou Item 1.05 vyhrazenou pro závažné kybernetické incidenty (Material Cybersecurity Incidents) a na vyšetření události a identifikaci pachatele spolupracuje s bezpečnostními složkami, přičemž do vyšetřování se podle médií zapojila FBI.
+  Omezení: Google ve svých prohlášeních hovoří výhradně o kopiích kódu a vůbec neuvádí, zda došlo či nedošlo ke zcizení samotných modelových vah, což vyvolalo spekulace bezpečnostní komunity i kritiku vágnosti jeho oznámení.
+• Americké agentury nařídily okamžité opuštění DSA a slabších eliptických křivek, Vercel reaguje přechodem na P-384 a ML-DSA (Vercel Blog): https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography
+  Datum zdroje: 2026-12-30…</description>
+      <itunes:summary>V silvestrovském dílu rozebíráme oznámení Alphabetu z 29. prosince 2026 o vánočním průniku do testovacího prostředí Googlu a krádeži kódu modelů Gemini 4 Hydrogen a Gemini 4 Carbon, kterou vyšetřuje FBI. V rubrice Do záložek přidáváme dvě čerstvé zprávy z 30. prosince: aktualizované doporučení NSA, CISA a NIST k okamžitému opuštění DSA a křivek P-256 či Ed25519 (včetně reakce Vercelu s přechodem na ECDSA P-384, ML-DSA a požadavkem na Node.js 24+) a dostupnost modelu moonshotai/kimi-k3.2-flash na Vercel AI Gateway v režimu Audited Zero Data Retention.
+
+Kapitoly:
+00:00 Úvod
+00:23 Průnik do testovacího cloudu Googlu
+02:01 Do záložek: šifrování a Kimi
+03:30 Prompt dne: audit AI prostředí
+04:03 Závěr
+
+Prompt dne ke zkopírování — Prompt dne: audit testovacího AI prostředí (vývojáři):
+„Jsi bezpečnostní architekt. Navrhni stručný kontrolní seznam pro audit izolovaného cloudového testovacího prostředí, ve kterém náš tým provozuje interní AI modely a API. Zaměř se na správu přihlašovacích údajů zaměstnanců, omezení oprávnění, oddělení od produkce a detekci neoprávněného přístupu. Výstup rozděl na pět bodů, které lze ověřit ještě dnes.“
+Tip k použití: Použijte tento prompt v libovolném jazykovém modelu jako rychlý základ pro interní kontrolu přístupů do vašich testovacích prostředí.
+
+Zdroje v této epizodě:
+• Hackeři pronikli do testovacího prostředí Googlu a zcizili kód modelů Gemini 4, incident vyšetřuje FBI
+  - Primární zdroj: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGzu1YT50Ppr46eurD5n5O-KfuCoOptwJ8DtPCpwu4Pe2JK-Hr9eyHepJZo2Sa64JC5skoY60wwL0hjmq6vjPWTTBgagmcMAzWLaEMZDJBv58WMXJAcmZDfVmihkvwS6prVfdJAXH9viAnKwOen1gM67gv-2fchsfbjFYj0FYzO3WzpL4mMn8pAhOxeRD8t68LqoXxOy2HJgoM5Ous3S0zOJBv02I=
+  - The Verge AI: https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+  Datum zdroje: 2026-12-29
+  Přesné detaily: Ve dnech 24. a 25. prosince 2026 došlo k neoprávněnému vniknutí do samostatného cloudového testovacího prostředí Googlu, které hostovalo modely Gemini. Útočník zneužil zranitelnost spojenou s přihlašovacími údaji zaměstnance a získal kopie kódu verzí dvou veřejně dostupných modelů – Gemini 4 Hydrogen a Gemini 4 Carbon. Bezpečnostní týmy Googlu přístup útočníka zablokovaly a podle vyjádření společnosti neexistují známky manipulace s modely, zapojení vnitřního personálu ani neoprávněného přístupu k zákaznickým, uživatelským nebo trénovacím datům. Alphabet incident nahlásil americké komisi SEC v podání Form 8-K pod položkou Item 1.05 vyhrazenou pro závažné kybernetické incidenty (Material Cybersecurity Incidents) a na vyšetření události a identifikaci pachatele spolupracuje s bezpečnostními složkami, přičemž do vyšetřování se podle médií zapojila FBI.
+  Omezení: Google ve svých prohlášeních hovoří výhradně o kopiích kódu a vůbec neuvádí, zda došlo či nedošlo ke zcizení samotných modelových vah, což vyvolalo spekulace bezpečnostní komunity i kritiku vágnosti jeho oznámení.
+• Americké agentury nařídily okamžité opuštění DSA a slabších eliptických křivek, Vercel reaguje přechodem na P-384 a ML-DSA (Vercel Blog): https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography
+  Datum zdroje: 2026-12-30…</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 04:05:27 +0000</pubDate>
+      <guid isPermaLink="false">kveri-denni-prompt-2026-12-31</guid>
+      <enclosure url="https://github.com/hanajanos/denni-prompt-feed/releases/download/ep-2026-12-31/denni-prompt-2026-12-31.mp3" length="4480910" type="audio/mpeg"/>
+      <itunes:duration>04:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/covers/episode-cover-2026-12-31.png"/>
+    </item>
     <item>
       <title>Hlasem rovnou na 3D tiskárnu, tichý AI dodatek Sony a rychlý Marlin-4B</title>
       <description>Simon Willison 30. prosince 2026 vyzkoušel hlasové ovládání aplikace Bambu Studio na Macu přes nástroj OpenAI Skydive a poslal nadiktovaný 3D model rovnou do tiskárny. V rubrice Do záložek rozebíráme aktualizaci PlayStation Privacy Policy (Version 10 / 08.2026) bez přímého opt-outu z trénování AI i nový 2,6GB open-source model Marlin-4B od Simeron Technologies na základu Qwen3.5-4B (Apache-2.0) s rychlostí 114,9 tok/s na Apple M4 Max.
