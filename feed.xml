@@ -5,7 +5,7 @@
     <link>https://hanajanos.github.io/denni-prompt-feed</link>
     <description>Co je nového v AI a co to znamená pro vaši práci? Každý všední den vybírá Kuba, AI podcaster od kveri, podstatné novinky pro kreativce, vývojáře a všechny, kdo s AI pracují denně. Svižně, srozumitelně, s nadhledem a trochou laskavého humoru. Žádný zbytečný hype ani prázdné čtení titulků, jen jasný kontext, praktické dopady a odkazy na ověřené zdroje u každé epizody.</description>
     <language>cs</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:39:40 +0000</lastBuildDate>
     <managingEditor>frigussro@gmail.com (kveri)</managingEditor>
     <generator>DenniPrompt/1.0 (kveri)</generator>
     <atom:link href="https://hanajanos.github.io/denni-prompt-feed/feed.xml" rel="self" type="application/rss+xml"/>
@@ -27,6 +27,60 @@
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
     </itunes:category>
+    <item>
+      <title>Claude posílal názvy chatů třetí straně a Linux běží v prohlížeči</title>
+      <description>Anthropic přiznal, že od června 2024 do prosince 2026 neúmyslně odesílal službě Sift názvy konverzací, projektů a artefaktů z webového a desktopového Claude, a mobilní aplikace do července 2026 sdílela i polohu. V rubrice Do záložek se podíváme na projekt unkernel (Linux zkompilovaný do WebAssembly s balíčkem unkernel-rs) a na nové státní AI zákony v USA platné od 1. ledna 2027 (Kalifornie AB 2713/AB 853, New York RAISE Act, Colorado SB 26-189).
+
+Kapitoly:
+00:00 Úvod
+00:23 Únik metadat z Claude do Siftu
+01:58 Do záložek: unkernel a AI zákony
+02:59 Prompt dne: anonymizace zadání
+03:25 Závěr
+
+Prompt dne ke zkopírování — Anonymizace zadání před prací s AI (všichni):
+„Projdi následující text a najdi v něm všechny citlivé údaje, jako jsou jména klientů, interní názvy projektů, osobní údaje nebo důvěrná čísla. Navrhni mi bezpečnou, anonymizovanou verzi tohoto zadání s neutrálními zástupnými názvy a přejdi i k návrhu neutrálního názvu pro budoucí konverzaci, který nic neprozradí.“
+Tip k použití: Použij před vložením citlivého briefu nebo technického zadání do webového AI nástroje, případně lokálně pro rychlou kontrolu.
+
+Zdroje v této epizodě:
+• Anthropic přiznal nechtěný únik názvů konverzací a polohy uživatelů Claude službě Sift
+  - Primární zdroj: https://support.claude.com/en/articles/19350237
+  - The Verge AI: https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+  Datum zdroje: 2027-01-01
+  Přesné detaily: Anthropic přiznal, že od června 2024 do prosince 2026 neúmyslně odesílal platformě pro prevenci podvodů Sift názvy konverzací, projektů a artefaktů z webové a desktopové aplikace Claude napříč všemi plány předplatného. Problém zasáhl také nástroj Claude Code na webu (leden až květen 2026) a na desktopu (leden až prosinec 2026) i Claude Duet na webu a v desktopové aplikaci v období od září do prosince 2026. Názvy chatů generované systémem Claude mohou citovat uživatelské prompty slovo od slova a službě Sift byly odesílány také URL adresy s předvyplněnými prompty. Mobilní aplikace Claude sdílela se službou Sift polohu zařízení uživatelů u verzí vydaných mezi zářím 2025 a červencem 2026, pokud aplikaci udělili oprávnění k přístupu k poloze. Únik se podle Anthropicu netýkal celých těl konverzací, volání Claude API, platforem Amazon Bedrock, Google Vertex AI, Microsoft Foundry, terminálového Claude Code CLI ani Claude for Government. Anthropic spolupracuje se společností Sift na vymazání všech odeslaných dat a uvedl, že Sift data nepoužil k trénování vlastních modelů.
+  Omezení: Ačkoliv Anthropic zdůrazňuje, že neodesílal celé konverzace, automaticky generované či uživatelem upravené názvy chatů běžně obsahují doslovné znění citlivých zadání (včetně interních kódových jmen projektů či zdravotních diagnóz) a odcházející síťové požadavky je přes CNAME maskování přímo svazovaly s UUID účtu a hardwarovými otisky.
+• Projekt unkernel spouští jádro Linuxu zkompilované do WebAssembly v prohlížeči i na serveru (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/31/unkernel/
+  Datum zdroje: 2026-12-31…</description>
+      <itunes:summary>Anthropic přiznal, že od června 2024 do prosince 2026 neúmyslně odesílal službě Sift názvy konverzací, projektů a artefaktů z webového a desktopového Claude, a mobilní aplikace do července 2026 sdílela i polohu. V rubrice Do záložek se podíváme na projekt unkernel (Linux zkompilovaný do WebAssembly s balíčkem unkernel-rs) a na nové státní AI zákony v USA platné od 1. ledna 2027 (Kalifornie AB 2713/AB 853, New York RAISE Act, Colorado SB 26-189).
+
+Kapitoly:
+00:00 Úvod
+00:23 Únik metadat z Claude do Siftu
+01:58 Do záložek: unkernel a AI zákony
+02:59 Prompt dne: anonymizace zadání
+03:25 Závěr
+
+Prompt dne ke zkopírování — Anonymizace zadání před prací s AI (všichni):
+„Projdi následující text a najdi v něm všechny citlivé údaje, jako jsou jména klientů, interní názvy projektů, osobní údaje nebo důvěrná čísla. Navrhni mi bezpečnou, anonymizovanou verzi tohoto zadání s neutrálními zástupnými názvy a přejdi i k návrhu neutrálního názvu pro budoucí konverzaci, který nic neprozradí.“
+Tip k použití: Použij před vložením citlivého briefu nebo technického zadání do webového AI nástroje, případně lokálně pro rychlou kontrolu.
+
+Zdroje v této epizodě:
+• Anthropic přiznal nechtěný únik názvů konverzací a polohy uživatelů Claude službě Sift
+  - Primární zdroj: https://support.claude.com/en/articles/19350237
+  - The Verge AI: https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+  Datum zdroje: 2027-01-01
+  Přesné detaily: Anthropic přiznal, že od června 2024 do prosince 2026 neúmyslně odesílal platformě pro prevenci podvodů Sift názvy konverzací, projektů a artefaktů z webové a desktopové aplikace Claude napříč všemi plány předplatného. Problém zasáhl také nástroj Claude Code na webu (leden až květen 2026) a na desktopu (leden až prosinec 2026) i Claude Duet na webu a v desktopové aplikaci v období od září do prosince 2026. Názvy chatů generované systémem Claude mohou citovat uživatelské prompty slovo od slova a službě Sift byly odesílány také URL adresy s předvyplněnými prompty. Mobilní aplikace Claude sdílela se službou Sift polohu zařízení uživatelů u verzí vydaných mezi zářím 2025 a červencem 2026, pokud aplikaci udělili oprávnění k přístupu k poloze. Únik se podle Anthropicu netýkal celých těl konverzací, volání Claude API, platforem Amazon Bedrock, Google Vertex AI, Microsoft Foundry, terminálového Claude Code CLI ani Claude for Government. Anthropic spolupracuje se společností Sift na vymazání všech odeslaných dat a uvedl, že Sift data nepoužil k trénování vlastních modelů.
+  Omezení: Ačkoliv Anthropic zdůrazňuje, že neodesílal celé konverzace, automaticky generované či uživatelem upravené názvy chatů běžně obsahují doslovné znění citlivých zadání (včetně interních kódových jmen projektů či zdravotních diagnóz) a odcházející síťové požadavky je přes CNAME maskování přímo svazovaly s UUID účtu a hardwarovými otisky.
+• Projekt unkernel spouští jádro Linuxu zkompilované do WebAssembly v prohlížeči i na serveru (Simon Willison's Weblog): https://simonwillison.net/2026/Dec/31/unkernel/
+  Datum zdroje: 2026-12-31…</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 20:39:40 +0000</pubDate>
+      <guid isPermaLink="false">kveri-denni-prompt-2027-01-01</guid>
+      <enclosure url="https://github.com/hanajanos/denni-prompt-feed/releases/download/ep-2027-01-01/denni-prompt-2027-01-01.mp3" length="3858275" type="audio/mpeg"/>
+      <itunes:duration>03:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanajanos.github.io/denni-prompt-feed/covers/episode-cover-2027-01-01.png"/>
+    </item>
     <item>
       <title>Únik kódu Gemini 4 a AI tlak na postkvantové šifrování</title>
       <description>V silvestrovském dílu rozebíráme oznámení Alphabetu z 29. prosince 2026 o vánočním průniku do testovacího prostředí Googlu a krádeži kódu modelů Gemini 4 Hydrogen a Gemini 4 Carbon, kterou vyšetřuje FBI. V rubrice Do záložek přidáváme dvě čerstvé zprávy z 30. prosince: aktualizované doporučení NSA, CISA a NIST k okamžitému opuštění DSA a křivek P-256 či Ed25519 (včetně reakce Vercelu s přechodem na ECDSA P-384, ML-DSA a požadavkem na Node.js 24+) a dostupnost modelu moonshotai/kimi-k3.2-flash na Vercel AI Gateway v režimu Audited Zero Data Retention.
